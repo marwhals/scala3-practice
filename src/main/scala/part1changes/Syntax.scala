@@ -3,7 +3,7 @@ package part1changes
 object Syntax {
 
   val ifExpression = if (2 > 3) "bigger" else "smaller"
-  val ifExpression_v2 = if 2 > 3 "bigger" else "smaller" // scala 3
+  val ifExpression_v2 = if 2 > 3 then "then" else "smaller" // scala 3
 
   // multi line ifs
   val ifExpression_v3 =
